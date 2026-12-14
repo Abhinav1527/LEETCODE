@@ -489,6 +489,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Abhinav1527/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 ## Queue
 |  |
@@ -642,6 +643,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Abhinav1527/LEETCODE/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
+| [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 ## Binary Tree
 |  |
@@ -838,6 +840,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0113-path-sum-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/Abhinav1527/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Abhinav1527/LEETCODE/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -911,4 +914,8 @@ If you found this repository useful, don't forget to ⭐ the repository!
 |  |
 | ------- |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Abhinav1527/LEETCODE/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
