@@ -116,6 +116,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0169-majority-element](https://github.com/Abhinav1527/LEETCODE/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Abhinav1527/LEETCODE/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Abhinav1527/LEETCODE/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0219-contains-duplicate-ii) |
@@ -490,6 +491,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Abhinav1527/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 ## Queue
@@ -644,6 +646,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Abhinav1527/LEETCODE/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
@@ -773,6 +776,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0054-spiral-matrix](https://github.com/Abhinav1527/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Abhinav1527/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/Abhinav1527/LEETCODE/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1572-matrix-diagonal-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/1572-matrix-diagonal-sum) |
@@ -842,6 +846,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0101-symmetric-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0113-path-sum-ii) |
+| [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/Abhinav1527/LEETCODE/tree/master/0938-range-sum-of-bst) |
