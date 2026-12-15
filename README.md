@@ -173,6 +173,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Abhinav1527/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Abhinav1527/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Abhinav1527/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Abhinav1527/LEETCODE/tree/master/2029-stone-game-ix) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Abhinav1527/LEETCODE/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Abhinav1527/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -645,6 +646,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -775,6 +777,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1572-matrix-diagonal-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/1572-matrix-diagonal-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Abhinav1527/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Abhinav1527/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2326-spiral-matrix-iv](https://github.com/Abhinav1527/LEETCODE/tree/master/2326-spiral-matrix-iv) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhinav1527/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -843,6 +846,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/Abhinav1527/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Abhinav1527/LEETCODE/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Monotonic Stack
 |  |
