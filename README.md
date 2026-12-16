@@ -106,6 +106,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0073-set-matrix-zeroes](https://github.com/Abhinav1527/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Abhinav1527/LEETCODE/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Abhinav1527/LEETCODE/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Abhinav1527/LEETCODE/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Abhinav1527/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Abhinav1527/LEETCODE/tree/master/0118-pascals-triangle) |
@@ -363,6 +364,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0032-longest-valid-parentheses](https://github.com/Abhinav1527/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Abhinav1527/LEETCODE/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Abhinav1527/LEETCODE/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Abhinav1527/LEETCODE/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Abhinav1527/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0187-repeated-dna-sequences](https://github.com/Abhinav1527/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/Abhinav1527/LEETCODE/tree/master/0205-isomorphic-strings) |
@@ -742,6 +744,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0051-n-queens](https://github.com/Abhinav1527/LEETCODE/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Abhinav1527/LEETCODE/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Abhinav1527/LEETCODE/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Abhinav1527/LEETCODE/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/Abhinav1527/LEETCODE/tree/master/0131-palindrome-partitioning) |
@@ -776,6 +779,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0054-spiral-matrix](https://github.com/Abhinav1527/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Abhinav1527/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Abhinav1527/LEETCODE/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/Abhinav1527/LEETCODE/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
@@ -841,6 +845,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Abhinav1527/LEETCODE/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0101-symmetric-tree) |
