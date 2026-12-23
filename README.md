@@ -546,6 +546,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0013-roman-to-integer](https://github.com/Abhinav1527/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Abhinav1527/LEETCODE/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/Abhinav1527/LEETCODE/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/Abhinav1527/LEETCODE/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/Abhinav1527/LEETCODE/tree/master/0189-rotate-array) |
 | [0223-rectangle-area](https://github.com/Abhinav1527/LEETCODE/tree/master/0223-rectangle-area) |
 | [0258-add-digits](https://github.com/Abhinav1527/LEETCODE/tree/master/0258-add-digits) |
@@ -588,6 +589,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0022-generate-parentheses](https://github.com/Abhinav1527/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Abhinav1527/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Abhinav1527/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Abhinav1527/LEETCODE/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/Abhinav1527/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Abhinav1527/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -608,6 +610,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Abhinav1527/LEETCODE/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Abhinav1527/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2063-vowels-of-all-substrings](https://github.com/Abhinav1527/LEETCODE/tree/master/2063-vowels-of-all-substrings) |
 ## Two Pointers
