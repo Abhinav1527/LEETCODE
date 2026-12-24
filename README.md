@@ -551,6 +551,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0223-rectangle-area](https://github.com/Abhinav1527/LEETCODE/tree/master/0223-rectangle-area) |
 | [0258-add-digits](https://github.com/Abhinav1527/LEETCODE/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Abhinav1527/LEETCODE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Abhinav1527/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav1527/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0523-continuous-subarray-sum) |
@@ -949,6 +950,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Abhinav1527/LEETCODE/tree/master/0319-bulb-switcher) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Abhinav1527/LEETCODE/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Graph Theory
 |  |
