@@ -556,6 +556,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Abhinav1527/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Abhinav1527/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Abhinav1527/LEETCODE/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhinav1527/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -667,6 +668,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0112-path-sum](https://github.com/Abhinav1527/LEETCODE/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
@@ -732,6 +734,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0187-repeated-dna-sequences](https://github.com/Abhinav1527/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0268-missing-number](https://github.com/Abhinav1527/LEETCODE/tree/master/0268-missing-number) |
 | [0491-non-decreasing-subsequences](https://github.com/Abhinav1527/LEETCODE/tree/master/0491-non-decreasing-subsequences) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Abhinav1527/LEETCODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Abhinav1527/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Abhinav1527/LEETCODE/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
@@ -876,6 +879,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [0200-number-of-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav1527/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/Abhinav1527/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav1527/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhinav1527/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
