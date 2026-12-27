@@ -245,6 +245,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhinav1527/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Abhinav1527/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhinav1527/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Abhinav1527/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Abhinav1527/LEETCODE/tree/master/3959-check-good-integer) |
 ## Hash Table
 |  |
@@ -421,6 +422,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhinav1527/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Abhinav1527/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhinav1527/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhinav1527/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -587,6 +589,7 @@ If you found this repository useful, don't forget to ⭐ the repository!
 | [3870-count-commas-in-range](https://github.com/Abhinav1527/LEETCODE/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abhinav1527/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Abhinav1527/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Abhinav1527/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Abhinav1527/LEETCODE/tree/master/3959-check-good-integer) |
 ## Dynamic Programming
 |  |
