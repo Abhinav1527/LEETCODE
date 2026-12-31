@@ -971,4 +971,5 @@ If you found this repository useful, don't forget to ⭐ the repository!
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Abhinav1527/LEETCODE/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Abhinav1527/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
